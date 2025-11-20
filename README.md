@@ -1,2 +1,5 @@
 # testrepo
-Coursera-Getting Started with Git and GitHub
+
+## Editing the file
+
+Its a markdown file in this repository
